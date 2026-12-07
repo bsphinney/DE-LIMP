@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-30 20:41:10",
+  "generated_at": "2026-12-07 21:15:07",
   "github": {
     "repo": null,
     "stars": 22,
     "forks": 1,
     "open_issues": 1,
     "traffic_14d": {
-      "clones": 693,
-      "clones_unique": 229,
-      "views": 58,
-      "views_unique": 29
+      "clones": 711,
+      "clones_unique": 257,
+      "views": 67,
+      "views_unique": 33
     },
     "release_downloads_all_time": 0,
     "per_release": []
@@ -21,7 +21,7 @@
   },
   "docker": {
     "image": null,
-    "pull_count": 469,
+    "pull_count": 475,
     "stars": 0
   }
 }
