@@ -1,23 +1,15 @@
 {
-  "updated_at": "2026-12-24T13:30:09+00:00",
+  "updated_at": "2026-12-25T13:20:28+00:00",
   "github": {
-    "clones_14d": 563,
-    "unique_users_14d": 217,
-    "views_14d": 115,
-    "unique_visitors_14d": 32,
+    "clones_14d": 566,
+    "unique_users_14d": 214,
+    "views_14d": 111,
+    "unique_visitors_14d": 30,
     "stars": 23,
     "forks": 1
   },
   "trends": {
     "clones": [
-  {
-    "date": "2026-12-09",
-    "count": 19
-  },
-  {
-    "date": "2026-12-10",
-    "count": 10
-  },
   {
     "date": "2026-12-11",
     "count": 18
@@ -65,17 +57,17 @@
   {
     "date": "2026-12-22",
     "count": 15
+  },
+  {
+    "date": "2026-12-23",
+    "count": 10
+  },
+  {
+    "date": "2026-12-24",
+    "count": 18
   }
 ],
     "views": [
-  {
-    "date": "2026-12-09",
-    "count": 3
-  },
-  {
-    "date": "2026-12-10",
-    "count": 2
-  },
   {
     "date": "2026-12-11",
     "count": 3
@@ -123,6 +115,14 @@
   {
     "date": "2026-12-22",
     "count": 2
+  },
+  {
+    "date": "2026-12-23",
+    "count": 2
+  },
+  {
+    "date": "2026-12-24",
+    "count": 1
   }
 ]
   },
